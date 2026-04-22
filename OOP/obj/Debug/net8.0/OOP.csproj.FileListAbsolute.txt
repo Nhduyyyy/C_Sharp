@@ -1,0 +1,14 @@
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/bin/Debug/net8.0/OOP
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/bin/Debug/net8.0/OOP.deps.json
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/bin/Debug/net8.0/OOP.runtimeconfig.json
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/bin/Debug/net8.0/OOP.dll
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/bin/Debug/net8.0/OOP.pdb
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/OOP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/OOP.AssemblyInfoInputs.cache
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/OOP.AssemblyInfo.cs
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/OOP.csproj.CoreCompileInputs.cache
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/OOP.dll
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/refint/OOP.dll
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/OOP.pdb
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/OOP.genruntimeconfig.cache
+/Users/nhatduy261179/Desktop/C_Sharp/OOP/obj/Debug/net8.0/ref/OOP.dll
